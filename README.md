@@ -7,7 +7,7 @@
 </p>
  
 <p align="center">
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=flat-square&logo=gmail&logoColor=A78BFA" /></a>
+  <a href="mailto:jahnaviboppana95@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=flat-square&logo=gmail&logoColor=A78BFA" /></a>
 </p>
  
 <br/>
@@ -15,8 +15,7 @@
 ## About
  
 Final-year B.Tech student in Computer Science (Artificial Intelligence) at Amrita Vishwa Vidyapeetham, Chennai. I work on applied AI, including fine-tuning language models, deep learning on real-world data, and building the backend and cloud infrastructure that puts models into production.
- 
-Currently working on a research paper in multimodal AI.
+
  
 <br/>
  
