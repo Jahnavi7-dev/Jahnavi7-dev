@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/signature.svg" alt="Jahnavi Sree B" width="640" />
+  <img src="./signature.svg" alt="Jahnavi Sree B" width="640" />
 </p>
 
 <p align="center">
@@ -10,17 +10,17 @@
   <a href="mailto:jahnaviboppana95@gmail.com"><img src="https://img.shields.io/badge/Get_in_touch-1a1b27?style=for-the-badge&logo=gmail&logoColor=A78BFA&labelColor=1a1b27" /></a>
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <h3 align="center">About</h3>
 
 <p align="center">
-  Final-year B.Tech student in Computer Science (Artificial Intelligence) at Amrita Vishwa Vidyapeetham, Chennai.<br/>
+  Final-year B.Tech student in Computer Science (Artificial Intelligence) at Amrita Vishwa Vidyapeetham, Coimbatore.<br/>
   I work on applied AI: fine-tuning language models, deep learning on real-world data,<br/>
   and building the backend and cloud infrastructure that puts models into production.
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <h3 align="center">Tech Stack</h3>
 
@@ -36,7 +36,7 @@
   <img src="https://img.shields.io/badge/Kaggle-1a1b27?style=flat-square&logo=kaggle&logoColor=20BEFF" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <h3 align="center">Featured Projects</h3>
 
@@ -49,7 +49,7 @@
 | [**Satellite Cloud Removal**](https://github.com/Jahnavi7-dev) | Reconstructing cloud-covered regions in satellite imagery | Deep Learning, Remote Sensing |
 | [**Kestral**](https://github.com/AshwinJR21/Kestral) | Software supply-chain security tool (team project); built the SBOM and dependency extraction module | Python, Security |
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
 
 <h3 align="center">GitHub Activity</h3>
 
@@ -62,4 +62,4 @@
   <img src="https://streak-stats.demolab.com?user=Jahnavi7-dev&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA" />
 </p>
 
-<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+<p align="center"><img src="./divider.svg" width="100%" /></p>
